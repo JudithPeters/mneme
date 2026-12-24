@@ -30,8 +30,7 @@ footer: images/background.jpg
 proofer: false
 
 # While true: shows a draft banner and asks search engines not to index the site.
-# Set to false when the placeholders are gone.
-draft: true
+draft: false
 
 # Icons in the footer. Remove the "#" to switch one on.
 links:

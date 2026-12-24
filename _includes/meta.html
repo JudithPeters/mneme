@@ -27,7 +27,7 @@
   {%- endcapture %}
 {% endif %}
 {% capture url -%}
-  {{ site.url }}{{ site.baseurl }}
+  {{ page.url | replace: "/index.html", "/" | absolute_url }}
 {%- endcapture %}
 
 {% assign description = description | xml_escape %}
@@ -38,7 +38,7 @@
 
 {% assign jpg = "images/share.jpg" | file_exists %}
 {% assign png = "images/share.png" | file_exists %}
-{% assign share = jpg | default: png | relative_url %}
+{% assign share = jpg | default: png | absolute_url %}
 
 {% assign published = page.date | date_to_xmlschema %}
 {% assign updated = page.last_modified_at | date_to_xmlschema %}
@@ -54,6 +54,12 @@
 <title>{{ fulltitle }}</title>
 
 <link rel="icon" href="{{ icon }}">
+
+<link rel="canonical" href="{{ url }}">
+
+{% if site.google-site-verification %}
+<meta name="google-site-verification" content="{{ site.google-site-verification }}">
+{% endif %}
 
 <meta name="title" content="{{ title }}">
 <meta name="description" content="{{ description }}">
