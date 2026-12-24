@@ -20,6 +20,7 @@ Text in `[square brackets]` is a placeholder. Find what is left with:
     grep -rnE "\[[A-Z][^]]*\]([^(]|$)" --include=*.md --include=*.yaml . | grep -v LICENSE
 
 `_data/citations.yaml` is generated; do not edit it.
+`google650b1d91e018154b.html` proves ownership to Google Search Console; keep it.
 `images/background.jpg` and `images/share.jpg` use the photo [Constructive interference](https://commons.wikimedia.org/wiki/File:Constructive_interference.jpg) by Scott Robinson, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recoloured and cropped. Keep the credit in the footer (`_includes/footer.html`) while you use it.
 The other artwork in `images/` is simulated, not data, except `theme-7t.jpg`, which shows open 7T data ([10.5281/zenodo.7858666](https://doi.org/10.5281/zenodo.7858666), sub-02).
 

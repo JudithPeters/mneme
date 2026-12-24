@@ -44,6 +44,11 @@ links:
 
 # front matter defaults
 defaults:
+  # Search Console verification file: keep out of the sitemap
+  - scope:
+      path: "google650b1d91e018154b.html"
+    values:
+      sitemap: false
   # all markdown files
   - scope:
       path: ""
