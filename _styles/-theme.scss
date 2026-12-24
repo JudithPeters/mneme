@@ -1,0 +1,54 @@
+---
+---
+
+// colors
+[data-dark="false"] {
+  --primary: #0b5c94;
+  --secondary: #e8754f;
+  --text: #14212e;
+  --background: #ffffff;
+  --background-alt: #f3f7fb;
+  --light-gray: #e0e0e0;
+  --gray: #808080;
+  --dark-gray: #404040;
+  --overlay: #00000020;
+}
+[data-dark="true"] {
+  --primary: #7cc3ea;
+  --secondary: #b9512f;
+  --text: #ffffff;
+  --background: #0c1c2e;
+  --background-alt: #122840;
+  --light-gray: #404040;
+  --gray: #808080;
+  --dark-gray: #b0b0b0;
+  --overlay: #ffffff10;
+}
+
+:root {
+  // font families
+  --title: "Newsreader", serif;
+  --heading: "Newsreader", serif;
+  --body: "Figtree", sans-serif;
+  --code: "Roboto Mono", monospace;
+
+  // font sizes
+  --large: 1.25rem;
+  --xl: 1.6rem;
+  --xxl: 2.2rem;
+
+  // font weights
+  --thin: 300;
+  --regular: 400;
+  --semi-bold: 500;
+  --bold: 600;
+
+  // text line spacing
+  --spacing: 1.75;
+  --compact: 1.5;
+
+  // effects
+  --rounded: 3px;
+  --shadow: 0 0 10px 0 var(--overlay);
+  --transition: 0.2s ease;
+}

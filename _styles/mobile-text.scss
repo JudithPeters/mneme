@@ -1,0 +1,13 @@
+---
+---
+
+// justified text leaves wide gaps in narrow columns
+@media (max-width: 700px) {
+  p {
+    text-align: left;
+  }
+}
+
+.card p {
+  text-align: left;
+}

@@ -1,0 +1,257 @@
+# DO NOT EDIT, GENERATED AUTOMATICALLY
+
+- id: doi:10.1038/s41583-025-00971-w
+  title: 'Ripple contributions to human memory: making the spiking content count'
+  authors:
+  - Joel Reithler
+  - Kelsey K. Sundby
+  - Kareem A. Zaghloul
+  publisher: Nature Reviews Neuroscience
+  date: '2025-09-17'
+  link: https://doi.org/hbbdv2
+  type: paper
+  tags:
+  - episodic memory
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1126/science.adr2813
+  title: Pronouns reactivate conceptual representations in human hippocampal neurons
+  authors:
+  - D. E. Dijksterhuis
+  - M. W. Self
+  - J. K. Possel
+  - J. C. Peters
+  - E. C. W. van Straaten
+  - S. Idema
+  - J. C. Baaijen
+  - S. M. A. van der Salm
+  - E. J. Aarnoutse
+  - N. C. E. van Klink
+  - P. van Eijsden
+  - S. Hanslmayr
+  - R. Chelvarajah
+  - F. Roux
+  - L. D. Kolibius
+  - V. Sawlani
+  - D. T. Rollings
+  - S. Dehaene
+  - P. R. Roelfsema
+  publisher: Science
+  date: '2024-09-27'
+  link: https://doi.org/g6c6cg
+  type: paper
+  tags:
+  - hippocampus
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/09658211.2024.2408321
+  title: Transient susceptibility to interference at event boundaries impacts long-term
+    memory of naturalistic episodes
+  authors:
+  - Hannah Bernhard
+  - Anna Gaidosch
+  - Rob P. W. Rouhl
+  - Vivianne H. J. M. Van Kranen-Mastenbroek
+  - Bernadette M. Jansma
+  - Peter de Weerd
+  - Mark J. Roberts
+  - Joel Reithler
+  publisher: Memory
+  date: '2024-10-14'
+  link: https://doi.org/hczs3g
+  type: paper
+  tags:
+  - episodic memory
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.cognition.2024.105859
+  title: Behavioural interference at event boundaries reduces long-term memory performance
+    in the virtual water maze task without affecting working memory performance
+  authors:
+  - Marie Pahlenkemper
+  - Hannah Bernhard
+  - Joel Reithler
+  - Mark J. Roberts
+  publisher: Cognition
+  date: '2024-09-01'
+  link: https://doi.org/hczs3h
+  type: paper
+  tags:
+  - spatial memory
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1093/cercor/bhad151
+  title: Imaging the columnar functional organization of human area MT+ to axis-of-motion
+    stimuli using VASO at 7 Tesla
+  authors:
+  - Alessandra Pizzuti
+  - Laurentius (Renzo) Huber
+  - Omer Faruk Gulban
+  - Amaia Benitez-Andonegui
+  - Judith Peters
+  - Rainer Goebel
+  publisher: Cerebral Cortex
+  date: '2023-05-30'
+  link: https://doi.org/hczs3j
+  type: paper
+  tags:
+  - 7T fMRI
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.neuroimage.2022.119625
+  title: Spatiotemporal patterns of sleep spindle activity in human anterior thalamus
+    and cortex
+  authors:
+  - Hannah Bernhard
+  - Frederic L.W.V.J. Schaper
+  - Marcus L.F. Janssen
+  - Erik D. Gommer
+  - Bernadette M. Jansma
+  - Vivianne Van Kranen-Mastenbroek
+  - Rob P.W. Rouhl
+  - Peter de Weerd
+  - Joel Reithler
+  - Mark J. Roberts
+  - Louis G. Wagner
+  - Albert J. Colon
+  - Danny M.W. Hilkmann
+  - Marielle C.G. Vlooswijk
+  - Jeske Nelissen
+  - Linda Ackermans
+  - Yasin Temel
+  publisher: NeuroImage
+  date: '2022-11-01'
+  link: https://doi.org/hczs3k
+  type: paper
+  tags:
+  - sleep
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41467-021-25150-0
+  title: Theta-phase dependent neuronal coding during sequence learning in human single
+    neurons
+  authors:
+  - Leila Reddy
+  - Matthew W. Self
+  - Benedikt Zoefel
+  - "Marl\xE8ne Poncet"
+  - Jessy K. Possel
+  - Judith C. Peters
+  - Johannes C. Baayen
+  - Sander Idema
+  - Rufin VanRullen
+  - Pieter R. Roelfsema
+  publisher: Nature Communications
+  date: '2021-08-10'
+  link: https://doi.org/gpcw9m
+  type: paper
+  tags:
+  - hippocampus
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1523/JNEUROSCI.3157-20.2021
+  title: Human Hippocampal Neurons Track Moments in a Sequence of Events
+  authors:
+  - Leila Reddy
+  - Benedikt Zoefel
+  - Jessy K. Possel
+  - Judith Peters
+  - Doris E. Dijksterhuis
+  - Marlene Poncet
+  - Elisabeth C. W. van Straaten
+  - Johannes C. Baayen
+  - Sander Idema
+  - Matthew W. Self
+  publisher: The Journal of Neuroscience
+  date: '2021-06-28'
+  link: https://doi.org/gkzgbp
+  type: paper
+  tags:
+  - hippocampus
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s42003-020-0764-0
+  title: Concurrent human TMS-EEG-fMRI enables monitoring of oscillatory brain state-dependent
+    gating of cortico-subcortical network activity
+  authors:
+  - Judith C. Peters
+  - Joel Reithler
+  - Tom A. de Graaf
+  - Teresa Schuhmann
+  - Rainer Goebel
+  - Alexander T. Sack
+  publisher: Communications Biology
+  date: '2020-01-22'
+  link: https://doi.org/ggjk3b
+  type: paper
+  tags:
+  - TMS-EEG-fMRI
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.tics.2011.05.004
+  title: 'Different states in visual working memory: when it guides attention and
+    when it does not'
+  authors:
+  - Christian N.L. Olivers
+  - Judith Peters
+  - Roos Houtkamp
+  - Pieter R. Roelfsema
+  publisher: Trends in Cognitive Sciences
+  date: '2011-06-01'
+  link: https://doi.org/fcfxg6
+  type: paper
+  tags:
+  - working memory
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1080/17588928.2022.2131746
+  title: 'Hippocampal activity in working memory tasks: sparse, yet relevant'
+  authors:
+  - Judith C. Peters
+  - Joel Reithler
+  publisher: Cognitive Neuroscience
+  date: '2022-10-02'
+  link: https://doi.org/hczs3m
+  type: paper
+  tags:
+  - working memory
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1523/JNEUROSCI.0591-12.2012
+  title: Task-Relevant and Accessory Items in Working Memory Have Opposite Effects
+    on Activity in Extrastriate Cortex
+  authors:
+  - Judith C. Peters
+  - Pieter R. Roelfsema
+  - Rainer Goebel
+  publisher: The Journal of Neuroscience
+  date: '2012-11-21'
+  link: https://doi.org/f4fcrf
+  type: paper
+  tags:
+  - working memory
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pbio.1002420
+  title: The Effects of Context and Attention on Spiking Activity in Human Early Visual
+    Cortex
+  authors:
+  - Matthew W. Self
+  - Judith C. Peters
+  - Jessy K. Possel
+  - Joel Reithler
+  - Rainer Goebel
+  - Peterjan Ris
+  - Danique Jeurissen
+  - Leila Reddy
+  - Steven Claus
+  - Johannes C. Baayen
+  - Pieter R. Roelfsema
+  publisher: PLOS Biology
+  date: '2016-03-25'
+  link: https://doi.org/f8gdb4
+  type: paper
+  tags:
+  - visual cortex
+  plugin: sources.py
+  file: sources.yaml

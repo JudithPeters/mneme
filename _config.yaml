@@ -1,0 +1,104 @@
+# Text in [square brackets] anywhere in this repository is a placeholder.
+
+# site properties and page defaults
+title: Mneme lab
+subtitle: "Multimodal NEuroscience of MEmory lab, Maastricht University"
+description: "The Mneme lab (Multimodal Neuroscience of Memory) studies human memory with neuroimaging and intracranial recordings at Maastricht University."
+# Shown to search engines only. Google ignores this list; the page descriptions matter more.
+keywords:
+  - PhD position cognitive neuroscience Netherlands
+  - PhD memory neuroscience Maastricht
+  - research master internship neuroimaging
+  - postdoc intracranial EEG
+  - human episodic memory
+  - hippocampal ripples
+  - memory replay
+  - sleep and memory
+  - event boundaries
+  - working memory
+  - 7T fMRI
+  - ultra-high field fMRI
+  - intracranial EEG
+  - iEEG
+  - sEEG
+  - human single-neuron recordings
+  - Maastricht University
+  - Faculty of Psychology and Neuroscience
+  - cognitive neuroscience lab Netherlands
+header: images/background.jpg
+footer: images/background.jpg
+proofer: false
+
+# While true: shows a draft banner and asks search engines not to index the site.
+# Set to false when the placeholders are gone.
+draft: true
+
+# Icons in the footer. Remove the "#" to switch one on.
+links:
+  email: j.peters@maastrichtuniversity.nl
+  google-scholar: 16LfNF0AAAAJ
+  # github: your-lab
+  # bluesky: your-lab.bsky.social
+  # linkedin: your-profile
+
+### jekyll settings
+
+# front matter defaults
+defaults:
+  # all markdown files
+  - scope:
+      path: ""
+    values:
+      layout: default
+  # markdown files in /_members
+  - scope:
+      type: "members"
+    values:
+      layout: member
+  # markdown files in /_posts
+  - scope:
+      type: "posts"
+    values:
+      layout: post
+
+collections:
+  # generate page for each member
+  members:
+    output: true
+  # generate page for each post
+  posts:
+    output: true
+
+# jekyll plugins
+plugins:
+  - jekyll-spaceship
+  - jekyll-sitemap
+  - jekyll-redirect-from
+  - jekyll-feed
+  - jekyll-last-modified-at
+
+# code block syntax highlighting
+highlighter: rouge
+
+# jekyll theme
+theme: null
+
+# sass settings
+sass:
+  sass_dir: _styles
+
+# force jekyll to include certain files/folders
+include:
+  - _styles
+  - _scripts
+
+# force jekyll to exclude certain files/folders
+exclude:
+  - README.md
+  - LICENSE.md
+
+# configure jekyll spaceship
+jekyll-spaceship:
+  mathjax-processor:
+    src:
+      - https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js
