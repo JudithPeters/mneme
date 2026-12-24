@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["mobile-text.scss"],"names":[],"mappings":"AACA;EACE;IACE;;;AAIJ;EACE","sourcesContent":["// justified text leaves wide gaps in narrow columns\n@media (max-width: 700px) {\n  p {\n    text-align: left;\n  }\n}\n\n.card p {\n  text-align: left;\n}\n"],"file":"mobile-text.css"}

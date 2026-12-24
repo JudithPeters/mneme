@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["draft.scss"],"names":[],"mappings":"AAAA;EACE;EACA;EACA;EACA;EACA;EACA;EACA","sourcesContent":[".draft-note {\n  margin: 0;\n  padding: 8px 20px;\n  background: #f2dfb8;\n  color: #14262b;\n  font-size: 0.9rem;\n  line-height: 1.4;\n  text-align: center;\n}\n"],"file":"draft.css"}
