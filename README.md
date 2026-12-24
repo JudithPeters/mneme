@@ -2,7 +2,7 @@
 
 Built with the [Greene Lab website template](https://github.com/greenelab/lab-website-template) ([documentation](https://greene-lab.gitbook.io/lab-website-template-docs)), under the licence in `LICENSE.md`.
 
-Visit **[judithpeters.github.io/mneme](https://judithpeters.github.io/mneme/)**
+Visit **[judithpeters.github.io/mneme](https://judithpeters.github.io/mneme)**
 
 ## Where to edit
 
