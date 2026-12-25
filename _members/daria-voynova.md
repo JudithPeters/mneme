@@ -1,8 +1,8 @@
 ---
 name: Daria Voynova
 image: images/portrait.svg
-role: student-assistant
+role: research-assistant
 affiliation: Brain Science, Maastricht University
 ---
 
-Daria Voynova is a student assistant in the lab and studies Brain Science at Maastricht University.
+Daria Voynova is a research assistant in the lab and studies Brain Science at Maastricht University.

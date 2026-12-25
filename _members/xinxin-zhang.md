@@ -5,4 +5,4 @@ role: phd
 affiliation: Maastricht University
 ---
 
-PhD student at Mneme.
+PhD student at the Mneme lab.

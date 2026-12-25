@@ -18,10 +18,6 @@ undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
 
-student-assistant:
-  icon: fa-solid fa-user-graduate
-  description: Student Assistant
-
 research-assistant:
   icon: fa-solid fa-clipboard-list
   description: Research Assistant

@@ -1,6 +1,6 @@
 ---
 title: Team
-description: "Principal investigators, PhD students and student assistants of the Mneme lab, Faculty of Psychology and Neuroscience, Maastricht University."
+description: "Principal investigators, PhD students and research assistants of the Mneme lab, Faculty of Psychology and Neuroscience, Maastricht University."
 nav:
   order: 3
   tooltip: People in the lab
@@ -19,9 +19,9 @@ nav:
 
 {% include section.html %}
 
-## Student assistants
+## Research assistants
 
-{% include list.html data="members" component="portrait" filter="role == 'student-assistant' and group != 'alum'" %}
+{% include list.html data="members" component="portrait" filter="role == 'research-assistant' and group != 'alum'" %}
 
 {% include section.html %}
 
