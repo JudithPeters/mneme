@@ -2,19 +2,29 @@
 description: "The Mneme lab is a cognitive neuroscience lab at Maastricht University, the Netherlands. We study human memory with 7T fMRI and intracranial EEG."
 ---
 
-{% comment %} Featured item: replace the text for new news, or delete everything up to "section.html" when there is none. This position closes on 1 January 2027. {% endcomment %}
+{% comment %} Featured items: replace the text for new news, or delete everything up to "section.html" when there is none. These positions close on 1 January 2027. {% endcomment %}
 
-## Featured
+## Featured: open PhD projects
 
 **Open only to candidates applying for a China Scholarship Council (CSC) scholarship**
 
-**PhD project: [Memory control in the human brain: why it fails and how to restore it](https://www.maastrichtuniversity.nl/file/13-memory-control-human-brain-why-it-fails-and-how-restore-itpdf)**
+Please express your interest by **1 January 2027** to the contact person of the project. Interviews may take place in the first week of January.
+
+**[Memory control in the human brain: why it fails and how to restore it](https://www.maastrichtuniversity.nl/file/13-memory-control-human-brain-why-it-fails-and-how-restore-itpdf)**
 
 How does the brain select which memories guide behaviour, and why does this sometimes fail? This project combines psychophysics with intracranial recordings in patients with epilepsy at Maastricht UMC+, and tests whether brain stimulation can modulate memory control.
 
-Please express your interest by **1 January 2027** to [j.peters@maastrichtuniversity.nl](mailto:j.peters@maastrichtuniversity.nl). Interviews may take place in the first week of January.
+Contact: Judith Peters, [j.peters@maastrichtuniversity.nl](mailto:j.peters@maastrichtuniversity.nl)
 
 {% include button.html link="https://www.maastrichtuniversity.nl/file/13-memory-control-human-brain-why-it-fails-and-how-restore-itpdf" text="Project description (PDF)" icon="fa-solid fa-file-pdf" %}
+
+**[Ripples of experience: tracking human memory of naturalistic episodes](https://www.maastrichtuniversity.nl/file/14-ripples-experience-tracking-human-memory-naturalistic-episodespdf)**
+
+How do people remember naturalistic events, and which brain signals mark successful and failed memory? This project combines behavioural experiments using short movie clips with intracranial EEG, with a focus on awake hippocampal ripples and their relation to brain states and other memory signals.
+
+Contact: Joel Reithler, [j.reithler@maastrichtuniversity.nl](mailto:j.reithler@maastrichtuniversity.nl)
+
+{% include button.html link="https://www.maastrichtuniversity.nl/file/14-ripples-experience-tracking-human-memory-naturalistic-episodespdf" text="Project description (PDF)" icon="fa-solid fa-file-pdf" %}
 
 {% include section.html %}
 
