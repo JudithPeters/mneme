@@ -1,1 +1,1 @@
-Sitemap: https://judithpeters.github.io/mneme/sitemap.xml
+Sitemap: https://judithpeters.github.io/mnemelab/sitemap.xml
