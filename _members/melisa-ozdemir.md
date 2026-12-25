@@ -6,3 +6,5 @@ affiliation: Maastricht University
 ---
 
 PhD student at the Mneme lab.
+
+**Topic:** Human intracranial EEG, ripples, memory
