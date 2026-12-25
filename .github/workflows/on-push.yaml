@@ -24,4 +24,6 @@ jobs:
 
   build-site:
     needs: update-citations
+    # if the citation lookup fails, still build with the last saved citations
+    if: ${{ !cancelled() }}
     uses: ./.github/workflows/build-site.yaml
