@@ -2,6 +2,22 @@
 description: "The Mneme lab is a cognitive neuroscience lab at Maastricht University, the Netherlands. We study human memory with 7T fMRI and intracranial EEG."
 ---
 
+{% comment %} Featured item: replace the text for new news, or delete everything up to "section.html" when there is none. This position closes on 1 January 2027. {% endcomment %}
+
+## Featured
+
+**Open only to candidates applying for a China Scholarship Council (CSC) scholarship**
+
+**PhD project: [Memory control in the human brain: why it fails and how to restore it](https://www.maastrichtuniversity.nl/file/13-memory-control-human-brain-why-it-fails-and-how-restore-itpdf)**
+
+How does the brain select which memories guide behaviour, and why does this sometimes fail? This project combines psychophysics with intracranial recordings in patients with epilepsy at Maastricht UMC+, and tests whether brain stimulation can modulate memory control.
+
+Please express your interest by **1 January 2027** to [j.peters@maastrichtuniversity.nl](mailto:j.peters@maastrichtuniversity.nl). Interviews may take place in the first week of January.
+
+{% include button.html link="https://www.maastrichtuniversity.nl/file/13-memory-control-human-brain-why-it-fails-and-how-restore-itpdf" text="Project description (PDF)" icon="fa-solid fa-file-pdf" %}
+
+{% include section.html %}
+
 The Mneme lab studies how the human brain forms, maintains and retrieves memories.
 We combine intracranial recordings, ultra-high-field fMRI and non-invasive brain stimulation at Maastricht University.
 
