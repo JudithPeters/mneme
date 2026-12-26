@@ -262,12 +262,12 @@
   - Joel Reithler
   - Teresa Schuhmann
   - Tom de Graaf
-  - Kâmil Uludağ
+  - "K\xE2mil Uluda\u011F"
   - Rainer Goebel
   - Alexander T. Sack
   publisher: Journal of Neurophysiology
-  date: '2013-02-01'
-  link: https://doi.org/10.1152/jn.00071.2012
+  date: '2013-02-15'
+  link: https://doi.org/f4mp7j
   type: paper
   tags:
   - TMS-EEG-fMRI
@@ -275,14 +275,15 @@
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1016/j.pneurobio.2011.04.004
-  title: 'Multimodal transcranial magnetic stimulation: using concurrent neuroimaging to reveal the neural network dynamics of noninvasive brain stimulation'
+  title: 'Multimodal transcranial magnetic stimulation: Using concurrent neuroimaging
+    to reveal the neural network dynamics of noninvasive brain stimulation'
   authors:
   - J. Reithler
-  - J. C. Peters
-  - A. T. Sack
+  - J.C. Peters
+  - A.T. Sack
   publisher: Progress in Neurobiology
   date: '2011-07-01'
-  link: https://doi.org/10.1016/j.pneurobio.2011.04.004
+  link: https://doi.org/ftvjsk
   type: paper
   tags:
   - TMS
