@@ -52,11 +52,10 @@ How do brain networks interact to support these working and long-term memory pro
 
 We link ultra-high-field fMRI at 7 Tesla with intracranial recordings in humans: single-neuron activity, local field potentials (LFP), stereo-EEG (sEEG) and electrocorticography (ECoG).
 
-At 7 Tesla, higher sensitivity and spatial resolution make it possible to resolve activity across cortical layers and columns. They also allow imaging of small subcortical nuclei and of the medial temporal lobe, including the hippocampal subfields, which are central to memory.
+At 7 Tesla, higher sensitivity and spatial resolution make it possible to resolve activity across cortical layers. They also allow imaging of small subcortical nuclei and of the medial temporal lobe, including the hippocampal subfields, which are central to memory.
 
 We also combine transcranial magnetic stimulation (TMS) with concurrent EEG and fMRI. TMS non-invasively perturbs a targeted region, EEG tracks the oscillatory state of the brain at that moment, and fMRI shows how the induced activity spreads through cortical and subcortical networks. After establishing that this combination is feasible, we found that strong alpha power before a TMS pulse reduced the evoked responses throughout the motor network, including the striatum and thalamus, in participants whose motor network responded to TMS.
 
-{% include citation.html lookup="doi:10.1093/cercor/bhad151" %}
 {% include citation.html lookup="doi:10.1371/journal.pbio.1002420" %}
 {% include citation.html lookup="doi:10.1038/s42003-020-0764-0" %}
 {% include citation.html lookup="doi:10.1152/jn.00071.2012" %}
