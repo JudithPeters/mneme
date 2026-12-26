@@ -14,6 +14,8 @@ nav:
 
 {% include figure.html image="images/theme-memory.jpg" caption="Simulated multichannel field potentials with two ripple events (illustration, not data)." width="600px" %}
 
+How are experiences encoded and consolidated into lasting memories? And how are laid-down memories subsequently retrieved? We study the role of event boundaries and prior knowledge in memory processing using behavioural experiments and intracranial recordings, with a particular interest in hippocampal ripples.
+
 New input presented immediately after an event impairs later recall of that event, whereas a delay of a few seconds protects it. We found this for movie clips and for spatial learning, which points to a rapid consolidation process at event offset.
 
 In patients with implanted electrodes, hippocampal neurons signal moments within a learned sequence, and medial temporal lobe neurons fire at distinct theta phases for successive items.
@@ -30,6 +32,8 @@ Ongoing work focuses on the detection and role of awake human hippocampal ripple
 
 {% include figure.html image="images/theme-control.jpg" caption="Simulated population trajectories in two task contexts (illustration, not data)." width="600px" %}
 
+Why do some items held in memory guide attention while others do not? We study the different states of information in visual working memory.
+
 Not every item in visual working memory influences what we attend to. Active items act as an attentional template and directly affect perception, whereas accessory items do not, and items compete for template status. In extrastriate cortex, the target item enhances processing of matching input while accessory items suppress it.
 
 Intracranial and lesion studies also point to hippocampal contributions to working memory that conventional fMRI does not easily capture.
@@ -43,6 +47,8 @@ Intracranial and lesion studies also point to hippocampal contributions to worki
 ## Neuroimaging
 
 {% include figure.html image="images/theme-7t.jpg" caption="BOLD response to visual motion in human MT+ at 7 Tesla, one participant. Data: [Pizzuti et al., 2023](https://doi.org/10.5281/zenodo.7858666)." width="600px" %}
+
+How do brain networks interact to support these working and long-term memory processes? And how do human neuroimaging and intracranial recordings (from single neurons to iEEG) align? We use 7 Tesla fMRI with matching behavioural paradigms across methodologies to investigate these questions.
 
 We link ultra-high-field fMRI at 7 Tesla with intracranial recordings in humans: single-neuron activity, local field potentials (LFP), stereo-EEG (sEEG) and electrocorticography (ECoG).
 
