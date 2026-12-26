@@ -31,7 +31,12 @@ Contact: Joel Reithler, [j.reithler@maastrichtuniversity.nl](mailto:j.reithler@m
 # About us
 {:style="font-size: var(--xxl)"}
 
-The Mneme lab aims to understand how human memory works, why it fails and how it can be restored. At Maastricht University, we combine intracranial recordings, ultra-high-field fMRI and non-invasive brain stimulation to reveal how the human brain encodes, maintains and retrieves information.
+The Mneme lab aims to understand how human memory works, why it fails and how it can be restored. At Maastricht University (in collaboration with Maastricht UMC+), we combine intracranial recordings, ultra-high-field fMRI and non-invasive brain stimulation to reveal how the human brain encodes, maintains and retrieves information.
+
+## Our values
+{:style="font-size: var(--large)"}
+
+Mneme is committed to an inclusive, respectful and supportive research environment. We welcome people of all backgrounds, identities, abilities and career stages, and believe that diverse perspectives make better science. We value equal opportunity, open discussion, mutual respect and scientific integrity, and we share our data, code and findings openly wherever possible.
 
 {% include button.html link="research" text="Research" icon="fa-solid fa-microscope" %}
 {% include button.html link="publications" text="Key publications" icon="fa-solid fa-scroll" %}

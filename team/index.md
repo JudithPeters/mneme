@@ -40,9 +40,3 @@ nav:
 | Mario Senden | Assistant Professor, Maastricht University ([CCN group](https://www.ccnmaastricht.com/)) |
 | Raphael Stolpe | Biotech start-up, Hamburg |
 | Rick van Hoof | Data Science Consultant, [Datacation](https://datacation.nl) |
-
-{% include section.html %}
-
-## Our values
-
-Mneme is committed to an inclusive, respectful and supportive research environment. We welcome people of all backgrounds, identities, abilities and career stages, and believe that diverse perspectives make better science. We value equal opportunity, open discussion, mutual respect and scientific integrity, and we share our data, code and findings openly wherever possible.
