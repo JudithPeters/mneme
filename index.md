@@ -2,9 +2,12 @@
 description: "The Mneme lab is a cognitive neuroscience lab at Maastricht University, the Netherlands. We study human memory with 7T fMRI and intracranial EEG."
 ---
 
-{% comment %} Featured items: replace the text for new news, or delete everything up to "section.html" when there is none. These positions close on 1 January 2027. {% endcomment %}
+{% comment %} News items: add new ones on top, each with a "###" title. Remove the PhD positions after 1 January 2027. {% endcomment %}
 
-## Featured: open PhD projects
+## News
+
+### Two open PhD positions
+{:style="font-size: var(--large)"}
 
 **Open only to candidates applying for a China Scholarship Council (CSC) scholarship**
 
