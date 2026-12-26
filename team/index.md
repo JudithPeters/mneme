@@ -29,17 +29,17 @@ nav:
 
 | Name | Now |
 | :-- | :-- |
+| Alessandra Pizzuti | Postdoctoral researcher, Massachusetts General Hospital and Harvard Medical School |
+| Anita Rasmijn-Tursic | Healthcare MRI scientist, Philips |
+| Arne Seehaus | Big-data analyst and consultant, Advisori |
 | Caroline Benjamins | Open University |
 | Hannah Bernhard | Writer, London |
-| Kris Evers | Industry, Stockholm |
 | Johannes Franz | Postdoctoral researcher, [Maastricht MultiModal Molecular Imaging Institute (M4i)](https://www.maastrichtuniversity.nl/research/maastricht-multimodal-molecular-imaging-institute-%E2%80%93-m4i), FHML, Maastricht University |
-| Alessandra Pizzuti | Postdoctoral researcher, Massachusetts General Hospital and Harvard Medical School |
-| Raphael Stolpe | Biotech start-up, Hamburg |
-| Rick van Hoof | Data Science Consultant, [Datacation](https://datacation.nl) |
+| Kris Evers | Industry, Stockholm |
 | Maite van der Miesen | Teacher and researcher, Maastricht University |
 | Mario Senden | Assistant Professor, Maastricht University ([CCN group](https://www.ccnmaastricht.com/)) |
-| Arne Seehaus | Big-data analyst and consultant, Advisori |
-| Anita Rasmijn-Tursic | Healthcare MRI scientist, Philips |
+| Raphael Stolpe | Biotech start-up, Hamburg |
+| Rick van Hoof | Data Science Consultant, [Datacation](https://datacation.nl) |
 
 {% include section.html %}
 
