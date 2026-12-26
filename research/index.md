@@ -52,9 +52,7 @@ How do brain networks interact to support these working and long-term memory pro
 
 We link ultra-high-field fMRI at 7 Tesla with intracranial recordings in humans: single-neuron activity, local field potentials (LFP), stereo-EEG (sEEG) and electrocorticography (ECoG).
 
-The two are complementary. fMRI at 7 Tesla can resolve cortical layers and columns, but it measures neural activity indirectly, through slow haemodynamics. Intracranial recordings capture spiking and field potentials with millisecond precision, but only where electrodes are placed for clinical reasons.
-
-At 7 Tesla, blood-volume-sensitive fMRI (VASO) resolves columnar organisation in human motion cortex with higher specificity than BOLD. Depth-electrode recordings in V2/V3 showed that spiking activity in human early visual cortex is modulated by both visual context and attention, and that gamma oscillations in the LFP can be used to estimate spiking response properties.
+At 7 Tesla, higher sensitivity and spatial resolution make it possible to resolve activity across cortical layers and columns. They also allow imaging of small subcortical nuclei and of the medial temporal lobe, including the hippocampal subfields, which are central to memory.
 
 {% include citation.html lookup="doi:10.1093/cercor/bhad151" %}
 {% include citation.html lookup="doi:10.1371/journal.pbio.1002420" %}
