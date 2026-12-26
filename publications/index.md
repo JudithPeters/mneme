@@ -2,7 +2,7 @@
 title: Publications
 description: "Key publications on human episodic and working memory, hippocampal ripples, human single-neuron recordings, intracranial EEG and ultra-high field fMRI."
 nav:
-  order: 2
+  order: 3
   tooltip: Key papers
 ---
 

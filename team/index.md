@@ -2,7 +2,7 @@
 title: Team
 description: "Principal investigators, PhD students and research assistants of the Mneme lab, Faculty of Psychology and Neuroscience, Maastricht University."
 nav:
-  order: 3
+  order: 2
   tooltip: People in the lab
 ---
 
