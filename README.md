@@ -12,6 +12,7 @@ Visit **[judithpeters.github.io/mnemelab](https://judithpeters.github.io/mnemela
 | Home, research, teaching and contact text | `index.md`, `research/index.md`, `teaching/index.md`, `contact/index.md` |
 | People (one file each) | `_members/` |
 | Key publications by DOI or PubMed ID | `_data/sources.yaml` |
+| Bold names, shortened author lists and shared first authors | `_data/authors.yaml` |
 | Optional: import everything from an ORCID record | `_data/orcid.yaml` |
 | Colours and fonts | `_styles/-theme.scss` |
 

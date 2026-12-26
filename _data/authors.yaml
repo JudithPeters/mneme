@@ -1,0 +1,19 @@
+# How author names are shown. Citation updates do not change this file.
+
+# names shown in bold
+bold:
+  - Judith C. Peters
+  - Judith Peters
+  - J. C. Peters
+  - Joel Reithler
+
+# exceptions per paper
+#   until: last author to show; the rest becomes "et al."
+#   mark: authors who get a * after their name
+#   note: explanation of the *
+papers:
+  "doi:10.1016/j.neuroimage.2022.119625":
+    until: Mark J. Roberts
+  "doi:10.1371/journal.pbio.1002420":
+    mark: [Matthew W. Self, Judith C. Peters, Jessy K. Possel]
+    note: shared first authors

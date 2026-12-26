@@ -82,6 +82,12 @@ orcid:
   tooltip: ORCID
   link: https://orcid.org/$VALUE
 
+pubmed:
+  icon: fa-solid fa-book-medical
+  text: PubMed
+  tooltip: PubMed
+  link: https://pubmed.ncbi.nlm.nih.gov/?term=$VALUE&sort=date
+
 google-scholar:
   icon: fa-brands fa-google
   text: Google Scholar

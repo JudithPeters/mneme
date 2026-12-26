@@ -8,7 +8,8 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-scroll" %}Key publications
 
-{% include button.html link="https://scholar.google.com/citations?user=16LfNF0AAAAJ" text="Full list on Google Scholar" icon="fa-brands fa-google" %}
+{% include button.html link="https://scholar.google.com/citations?user=16LfNF0AAAAJ" text="Judith Peters on Google Scholar" icon="fa-brands fa-google" %}
+{% include button.html link="https://pubmed.ncbi.nlm.nih.gov/?term=Reithler+J%5BAuthor%5D&sort=date" text="Joel Reithler on PubMed" icon="fa-solid fa-book-medical" %}
 
 {% include section.html %}
 

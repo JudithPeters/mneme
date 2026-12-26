@@ -47,16 +47,38 @@
         {% endif %}
         tabindex="0"
       >
-        {{
-          citation.authors
-          | join: ","
-          | split: ","
-          | array_carve: 5
+        {% assign display = site.data.authors.papers[citation.id] %}
+        {% assign authors = citation.authors | join: "," | split: "," %}
+        {% if display.until %}
+          {% assign all = authors %}
+          {% assign authors = "" | split: "," %}
+          {% for author in all %}
+            {% assign authors = authors | push: author %}
+            {% if author == display.until %}{% break %}{% endif %}
+          {% endfor %}
+          {% if authors.size < all.size %}
+            {% assign authors = authors | push: "et al." %}
+          {% endif %}
+        {% else %}
+          {% assign authors = authors | array_carve: 5 %}
+        {% endif %}
+        {% assign text = authors
           | join: ", "
+          | replace: ", et al.", " et al."
           | markdownify
           | remove: "<p>" | remove: "</p>"
-          | default: "[no author info]"
-        }}
+          | strip
+        %}
+        {% for author in display.mark %}
+          {% assign marked = author | append: "*" %}
+          {% assign text = text | replace: author, marked %}
+        {% endfor %}
+        {% for author in site.data.authors.bold %}
+          {% assign strong = "<strong>" | append: author | append: "</strong>" %}
+          {% assign text = text | replace: author, strong %}
+        {% endfor %}
+        {{ text | default: "[no author info]" }}
+        {% if display.note %}(* {{ display.note }}){% endif %}
       </div>
 
       <div class="citation-details">
