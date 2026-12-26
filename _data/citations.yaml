@@ -255,3 +255,37 @@
   - visual cortex
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1152/jn.00071.2012
+  title: On the feasibility of concurrent human TMS-EEG-fMRI measurements
+  authors:
+  - Judith C. Peters
+  - Joel Reithler
+  - Teresa Schuhmann
+  - Tom de Graaf
+  - Kâmil Uludağ
+  - Rainer Goebel
+  - Alexander T. Sack
+  publisher: Journal of Neurophysiology
+  date: '2013-02-01'
+  link: https://doi.org/10.1152/jn.00071.2012
+  type: paper
+  tags:
+  - TMS-EEG-fMRI
+  key-paper: false
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.pneurobio.2011.04.004
+  title: 'Multimodal transcranial magnetic stimulation: using concurrent neuroimaging to reveal the neural network dynamics of noninvasive brain stimulation'
+  authors:
+  - J. Reithler
+  - J. C. Peters
+  - A. T. Sack
+  publisher: Progress in Neurobiology
+  date: '2011-07-01'
+  link: https://doi.org/10.1016/j.pneurobio.2011.04.004
+  type: paper
+  tags:
+  - TMS
+  key-paper: false
+  plugin: sources.py
+  file: sources.yaml

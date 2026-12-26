@@ -15,5 +15,7 @@ nav:
 
 {% assign papers = site.data.citations | sort: "date" | reverse %}
 {% for paper in papers %}
-  {% include citation.html lookup=paper.id %}
+  {% unless paper.key-paper == false %}
+    {% include citation.html lookup=paper.id %}
+  {% endunless %}
 {% endfor %}

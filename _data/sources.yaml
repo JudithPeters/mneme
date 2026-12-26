@@ -54,3 +54,15 @@
 - id: doi:10.1371/journal.pbio.1002420
   type: paper
   tags: ["visual cortex"]
+
+# "key-paper: false" keeps a paper off the Publications page; other pages can still cite it.
+
+- id: doi:10.1152/jn.00071.2012
+  type: paper
+  tags: ["TMS-EEG-fMRI"]
+  key-paper: false
+
+- id: doi:10.1016/j.pneurobio.2011.04.004
+  type: paper
+  tags: ["TMS"]
+  key-paper: false
